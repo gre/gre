@@ -198,8 +198,8 @@ const choices = [
       "https://objkt.com/tokens/KT1EhesmoVKQ3qTjG9V2MmYxQn7HVtozk3RP/0",
     collections: [
       {
-        url: "https://objkt.com/users/greweb",
-        description: "IF NOT REDEEMABLE, any Plottable work from objkt.com/users/greweb",
+        url: "https://objkt.com/users/tz1cgQAQfECg5bPASYTMyJ9QJQjSUi8rfL67",
+        description: "IF NOT REDEEMABLE, any Plottable work by greweb on objkt.com",
       },
     ],
   },

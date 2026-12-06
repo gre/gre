@@ -67,9 +67,8 @@ export default {
       id: "opensea",
       url: "https://opensea.io/greweb?tab=created",
       icon: "/icons/eth.svg",
-      text: "greweb.eth",
+      text: "opensea",
       color: "#3C3C3B",
-      highlighted: true,
     },
     /*
     {
@@ -80,13 +79,12 @@ export default {
     },
     */
     {
-      id: "fxhash",
-      url: "https://objkt.com/users/greweb",
+      id: "objkt",
+      url: "https://objkt.com/users/tz1cgQAQfECg5bPASYTMyJ9QJQjSUi8rfL67",
       icon: "/icons/tz.svg",
-      text: "greweb.tez",
+      text: "objkt",
       extra: true,
       color: "#2C7DF7",
-      highlighted: true,
     },
     {
       id: "itch.io",
