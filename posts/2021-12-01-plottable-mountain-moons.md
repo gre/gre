@@ -7,9 +7,9 @@ tags:
   - plot
 ---
 [plotnft]: https://greweb.me/plots/nft
-[fxhash]: https://objkt.com/users/greweb
+[fxhash]: https://objkt.com/users/tz1cgQAQfECg5bPASYTMyJ9QJQjSUi8rfL67
 
-**=> https://objkt.com/users/greweb <= is where you can find my plottable generators.**
+**=> https://objkt.com/users/tz1cgQAQfECg5bPASYTMyJ9QJQjSUi8rfL67 <= is where you can find my plottable generators.**
 
 I plan to release a plottable generator every Wednesday – this article covers today's release & share some thoughts on how to approach generative art variety.
 
@@ -31,7 +31,7 @@ I have also improved the ink simulating shader and added animation to make it vi
 
 <video loop autoPlay muted src="/images/2021/12/plottable-mountain-moons/promo1.mp4"  width="100%"></video>
 
-**Find it on => https://objkt.com/users/greweb <=**
+**Find it on => https://objkt.com/users/tz1cgQAQfECg5bPASYTMyJ9QJQjSUi8rfL67 <=**
 
 ## Tips: Prototype, prototype, prototype
 
