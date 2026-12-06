@@ -10,7 +10,7 @@ tags:
   - slimes
 ---
 
-A 70x50cm charcoal plot, based on generator ["Plottable Slimes"](https://www.fxhash.xyz/generative/18109) and adapted to A1 size for charcoal usage.
+A 70x50cm charcoal plot, based on generator ["Plottable Slimes"](https://objkt.com/collections/fxhash/projects/18109) and adapted to A1 size for charcoal usage.
 
 <img width="100%" src="/images/plots/646-photo.jpg"/>
 

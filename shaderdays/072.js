@@ -12,7 +12,7 @@ export const exportPaletteGenOnce = false;
 export const exportPaletteSize = 256;
 
 export const nfts = [
-  { url: "https://hicetnunc.xyz/objkt/87918", text: "hic et nunc NFT" },
+  { url: "https://teia.art/objkt/87918", text: "hic et nunc NFT" },
 ];
 
 export const Shader = ({ time, n }) => {

@@ -12,7 +12,7 @@ tags:
 ---
 
 [webaudioapi]: https://dvcs.w3.org/hg/audio/raw-file/tip/webaudio/specification.html
-[glslheroku]: http://glsl.heroku.com/
+[glslheroku]: https://glslsandbox.com/
 [glsl.js]: /2013/02/glsl-js-a-javascript-glsl-library-dry-efficient/
 [js13kgames]: http://js13kgames.com/
 [beez]: /2013/09/beez
@@ -61,7 +61,7 @@ I used my [glsl.js][glsl.js] wrapper to easily have a shader rendering the whole
 > the main principle is to define **a function which returns a Color for a given Position**.
 > I use to call it "Functional Rendering" in opposite to "Procedural Rendering". I'll talk again about those concepts soon.
 
-I started my graphics by forking [this very interesting glow effect](http://glsl.heroku.com/e#10795.2).
+I started my graphics by forking [this very interesting glow effect](https://glslsandbox.com/e#10795.2).
 
 ## Prototyping the game ideas
 

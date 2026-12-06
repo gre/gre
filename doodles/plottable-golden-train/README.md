@@ -8,7 +8,7 @@ Allowlist to <insertaddress> to be able to mint 60 NFT during the "pre-mint" pha
 
 - **Article: https://publicworks.art/blog/plottable-golden-train-by-greweb**
 - **Link of the generator on publicworks.art: https://publicworks.art/work/plottable-golden-train**
-- **Link of the generator on Stargaze: https://www.stargaze.zone/launchpad/stars19hmnq0sw42pvsy79vl7adgpc8hy30lltjuhr4rje4sghz9cl96wqec3g9f**
+- **Link of the generator on Stargaze: https://stargaze.zone/l/stars19hmnq0sw42pvsy79vl7adgpc8hy30lltjuhr4rje4sghz9cl96wqec3g9f**
 
 # Plottable Golden Train
 

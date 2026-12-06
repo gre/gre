@@ -4,7 +4,7 @@ title: "Mandelglitch #64"
 image: /images/plots/1042.jpg
 sourceFolderURL: https://github.com/gre/gre/tree/master/doodles/plottable-mandelglitch
 sourceFolder: plottable-mandelglitch
-nft: https://www.fxhash.xyz/gentk/FX1-3753
+nft: https://objkt.com/tokens/KT1EfsNuqwLAWDd3o4pvfUx1CAh5GMdTrRvr/3753
 tweet: https://twitter.com/greweb/status/1639173215405723654
 tags:
   - mandelglitch

@@ -7,7 +7,7 @@ tags:
   - shaders
 ---
 
-[create]: https://ethblock.art/create/24
+[create]: https://opensea.io/collection/blockart
 [opensea]: https://opensea.io
 [tech]: /2021/04/cryptoaliens-tech
 
@@ -102,11 +102,11 @@ At creation time, the minter also have the ability to move a bit the specimen:
 - `mod3` will flex a bit the shape to make it torn & twist a bit.
 - `mod4` have an impact on the color palette scaling.
 
-**On top of this, mods have the ability to transform the skin texturing** which is actually based on [Mandelglitch BlockStyle](https://ethblock.art/create/17)! That means the rarity elements of Mandelglitch are shared in this new BlockStyle.
+**On top of this, mods have the ability to transform the skin texturing** which is actually based on Mandelglitch BlockStyle! That means the rarity elements of Mandelglitch are shared in this new BlockStyle.
 
 ### mmh, Mandelglitch BlockStyle?
 
-<a href="https://ethblock.art/create/17"><img src="/images/posts/cryptoaliens/mandelglitch.png" width="10%" /></a> **[Mandelglitch](https://ethblock.art/create/17) is a BlockStyle on [ethblock.art](https://ethblock.art/create/17), derived from Mandelbrot fractal.**
+<img src="/images/posts/cryptoaliens/mandelglitch.png" width="10%" /> **Mandelglitch is a BlockStyle on ethblock.art, derived from Mandelbrot fractal.**
 
 The visibility of Mandelglitch on the skin has been intentionally contained, but sometimes it is more visible. Here are two examples:
 

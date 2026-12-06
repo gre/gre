@@ -5,7 +5,7 @@ image: /images/plots/484.jpg
 description: "Physical version of #81 mint of Plottable Fibers."
 sourceFolderURL: https://github.com/gre/gre/tree/master/doodles/plottable-fibers
 sourceFolder: plottable-fibers
-nftGenerator: https://www.fxhash.xyz/gentk/600363
+nftGenerator: https://objkt.com/tokens/KT1U6EHmNxJTkvaWJ4ThczG4FSDaHC21ssvi/600363
 tags:
   - plottable-fibers
 ---

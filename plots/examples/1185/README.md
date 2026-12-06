@@ -4,7 +4,7 @@ title: "Plottable Clouds #91"
 image: /images/plots/1185.jpg
 sourceFolderURL: https://github.com/gre/gre/tree/master/doodles/plottable-clouds
 sourceFolder: plottable-clouds
-nft: https://www.fxhash.xyz/gentk/FX1-62620
+nft: https://objkt.com/tokens/KT1EfsNuqwLAWDd3o4pvfUx1CAh5GMdTrRvr/62620
 tags:
   - plottable-clouds
   - A6

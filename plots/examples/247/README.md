@@ -9,4 +9,4 @@ sourceFolder: 239
 ---
 
 - More information about Pattern03: https://greweb.me/2021/08/pattern-03
-- Digital mint: https://ethblock.art/view/6573
+- Digital mint: https://opensea.io/item/ethereum/0xb80fbf6cdb49c33dc6ae4ca11af8ac47b0b4c0f3/6573

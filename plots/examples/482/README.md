@@ -4,7 +4,7 @@ title: "Mountain Moons #286"
 image: /images/plots/482.jpg
 sourceFolderURL: https://github.com/gre/gre/tree/master/doodles/plottable-mountain-moons
 sourceFolder: plottable-mountain-moons
-nftGenerator: https://www.fxhash.xyz/gentk/180790
+nftGenerator: https://objkt.com/tokens/KT1KEa8z6vWXDJrVqtMrAeDVzsvxat3kHaCE/180790
 tags:
   - plottable-mountain-moons
 ---

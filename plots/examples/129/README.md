@@ -9,7 +9,7 @@ objkts:
   - 71006
 ---
 
-Here is "Jumping blob" my second ["plot loop" (see article)](https://greweb.me/2021/05/plot-loops). The main digital art is a 1920p video loop of 8 frames available as a [Tezos hicetnunc NFT](https://www.hicetnunc.xyz/objkt/71006). The physical art is 8 frames of A5 size, the square of the drawing is 12cm by 12cm and they are offered when [buying the NFT](https://www.hicetnunc.xyz/objkt/71006) (8 editions, assigned in buy order).
+Here is "Jumping blob" my second ["plot loop" (see article)](https://greweb.me/2021/05/plot-loops). The main digital art is a 1920p video loop of 8 frames available as a [Tezos hicetnunc NFT](https://teia.art/objkt/71006). The physical art is 8 frames of A5 size, the square of the drawing is 12cm by 12cm and they are offered when [buying the NFT](https://teia.art/objkt/71006) (8 editions, assigned in buy order).
 
 There are 8 frames plotted recreating the "jumping blob" animation (shader implemented in [https://greweb.me/shaderday/67](https://greweb.me/shaderday/67)). Each frame is plotted with two fountain pens (Diamine inks: Pink and Turquoise) on Canson Bristal (A5 format), and takes about an hour to plot.
 

@@ -81,7 +81,7 @@ export default {
     */
     {
       id: "fxhash",
-      url: "https://fxhash.xyz/u/greweb",
+      url: "https://objkt.com/users/greweb",
       icon: "/icons/tz.svg",
       text: "greweb.tez",
       extra: true,

@@ -4,7 +4,7 @@ title: "Plottable Letters"
 image: /images/plots/368.jpg
 description: "Plottable Letters plays with letters, digits, and basic shapes. There is a great chance to obtain a 'GM', but also many other letter combination."
 sourceFolderURL: https://github.com/gre/gre/tree/master/doodles/plottable-letters
-nftGenerator: https://www.fxhash.xyz/u/greweb
+nftGenerator: https://objkt.com/users/greweb
 tags:
   - plottable-letters
 ---

@@ -3,7 +3,7 @@ date: "2021-12-07"
 title: "Plottable Mesh"
 image: /images/plots/341.jpg
 description: "This plot is the 'OG plot' that covers my new Plottable Mesh generator."
-nftGenerator: https://www.fxhash.xyz/u/greweb
+nftGenerator: https://objkt.com/users/greweb
 tags:
   - plottable-mesh
 ---

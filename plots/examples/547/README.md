@@ -4,7 +4,7 @@ title: "Circleception #63"
 image: /images/plots/547.gif
 video: /images/plots/547.mp4
 sourceFolderURL: https://github.com/gre/gre/tree/master/doodles/plottable-loop-circleception
-nft: https://objkt.com/asset/KT1AZYsEjt8HFEXWZUjGVfBxtzKPobNo3x1t/7
+nft: https://objkt.com/tokens/KT1AZYsEjt8HFEXWZUjGVfBxtzKPobNo3x1t/7
 tags:
   - plotloop
   - circleception
@@ -18,7 +18,7 @@ tags:
 
 A quick recap of the whole process:
 
-- Last week was released 'Plottable Circleception' generator on [fxhash.xyz](<https://www.fxhash.xyz/generative/slug/plottable-circleception-(8-frames)>)
+- Last week was released 'Plottable Circleception' generator on [fxhash.xyz](<https://objkt.com/collections/fxhash/projects/14692>)
 - It generates digital NFT of an animation. Each outcome is the recipe of the plot that also can be physically produced.
 - Each owner of such recipe can request me a plot via https://greweb.me/plots/nft which can then produces a physical output (with fountain pens, ink and paper)
 - The physical output is shipped to the collector

@@ -19,7 +19,7 @@ One week ago, I’ve released a [technical web experiment][1] featuring **a coll
 [4]: https://github.com/playframework/Play20/wiki/Iteratees
 [5]: https://github.com/gre/playpainter/blob/master/scala/app/controllers/Application.scala
 [6]: http://github.com/gre/playpainter
-[7]: http://playpainter.greweb.fr/
+[7]: https://github.com/gre/playpainter
 [8]: https://github.com/gre/playpainter/issues/1
 [9]: https://twitter.com/dbathily
 

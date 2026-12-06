@@ -1,7 +1,7 @@
 ---
 date: "2022-11-20"
 title: "Art Deco"
-nftGenerator: https://www.fxhash.xyz/generative/slug/plottable-art-deco
+nftGenerator: https://objkt.com/collections/fxhash/projects/23906
 image: /images/plots/894.jpg
 tags:
 - A4

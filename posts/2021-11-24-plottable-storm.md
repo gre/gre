@@ -7,7 +7,7 @@ tags:
   - plot
 ---
 [plotnft]: https://greweb.me/plots/nft
-[fxhash]: https://www.fxhash.xyz/generative/1050
+[fxhash]: https://objkt.com/collections/fxhash/projects/1050
 
 
 ## The "Plottable NFT" paradigm
@@ -35,7 +35,7 @@ The NFT vs physical art decoupling allows a business model that allows both the 
 
 ### RELEASING "Plottable Storm" on fxhash.xyz
 
-[**=> Check my profile on fxhash.xyz <=**][fxhash]
+[**=> Check it on objkt.com <=**][fxhash]
 
 **Here is one digital ink simulated version: (this is not a photo!)**
 

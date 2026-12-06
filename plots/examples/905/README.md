@@ -1,7 +1,7 @@
 ---
 date: "2023-01-31"
 title: "Sliced Spiral (proto 1)"
-nftGenerator: https://www.fxhash.xyz/generative/slug/plottable-sliced-spiral
+nftGenerator: https://objkt.com/collections/fxhash/projects/24533
 sourceFolderURL: https://github.com/gre/gre/tree/master/doodles/plottable-sliced-spiral
 sourceFolder: plottable-sliced-spiral
 image: /images/plots/905.jpg

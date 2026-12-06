@@ -5,7 +5,7 @@ image: /images/plots/414.jpg
 description: "The space is distributed using two levels of circle packing and then connected with doodles filling using spirals and connecting them all with one curve."
 tags:
   - shape-packing
-nft: https://objkt.com/asset/KT1XBzsXAGCAPCp69T2fZmQitpu77iE2D1he/1
+nft: https://objkt.com/tokens/KT1XBzsXAGCAPCp69T2fZmQitpu77iE2D1he/1
 ---
 
 The space is distributed using two levels of circle packing and then connected with doodles filling using spirals and connecting them all with one curve.

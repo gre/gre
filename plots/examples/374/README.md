@@ -7,7 +7,7 @@ tags:
   - genuary
 ---
 
-**Tribute to [@maxwellinked's work](https://objkt.com/profile/maxwellinked)** and notably the "Waiting Room": https://objkt.com/asset/hicetnunc/606990.
+**Tribute to [@maxwellinked's work](https://objkt.com/profile/maxwellinked)** and notably the "Waiting Room": https://objkt.com/tokens/hicetnunc/606990.
 
 This is a different version of [/plots/369](/plots/369) playing with different values. This plot was offered to maxwellinked <3
 

@@ -1,6 +1,6 @@
 # Plottable Wireframe (8 frames)
 
-**Collection on https://www.fxhash.xyz/generative/13157**
+**Collection on https://objkt.com/collections/fxhash/projects/13157**
 
 More info: https://greweb.me/plots/509
 

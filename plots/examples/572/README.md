@@ -4,7 +4,7 @@ title: "Era Primitive (Prototype 3)"
 image: /images/plots/572.jpg
 description: "Plot reveal for 'Plottable Era: (I) Primitive'"
 sourceFolderURL: https://github.com/gre/gre/tree/master/doodles/plottable-era-primitive
-nftGenerator: https://www.fxhash.xyz/generative/16313
+nftGenerator: https://objkt.com/collections/fxhash/projects/16313
 tags:
   - era
   - era-primitive

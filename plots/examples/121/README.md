@@ -20,7 +20,7 @@ Every frame is generated with a Rust script I wrote.
 
 <img width="100%" src="/images/plots/121_walled.jpg"/>
 
-**The animation is released as a NFT video** on [hicetnunc](https://www.hicetnunc.xyz/). There are 16 editions, as many as there were frames plotted. The NFT video is an art in itself.
+**The animation is released as a NFT video** on [hicetnunc](https://teia.art/). There are 16 editions, as many as there were frames plotted. The NFT video is an art in itself.
 
 By buying a frame (by order of buy), the first buyer also chose what happens to the physical plot: either I keep it OR you can claim it (contact me on Twitter) and have me sending it anywhere in the world!
 

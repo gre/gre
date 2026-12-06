@@ -1,3 +1,3 @@
 # Memory
 
-https://www.hicetnunc.xyz/objkt/32659
+https://teia.art/objkt/32659

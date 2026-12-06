@@ -2,7 +2,7 @@
 date: "2022-09-08"
 title: "Red yarn balls"
 sourceFolder: 652
-nft: https://objkt.com/asset/KT1APMELdEFSBu6ns8GaBh16wreGz3nv8afH/7
+nft: https://objkt.com/tokens/KT1APMELdEFSBu6ns8GaBh16wreGz3nv8afH/7
 image: /images/plots/662.jpg
 tags:
   - 70x50cm

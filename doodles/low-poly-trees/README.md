@@ -16,7 +16,7 @@ https://creativecommons.org/licenses/by-sa/4.0/
 
 # Rust+WASM setup
 # https://rustup.rs/
-# https://rustwasm.github.io/wasm-pack/installer/
+# https://wasm-bindgen.github.io/wasm-pack/installer/
 ```
 
 **first start:**

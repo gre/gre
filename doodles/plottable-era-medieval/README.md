@@ -1,6 +1,6 @@
 # Plottable Era: (II) Medieval
 
-**The collection has been released on https://www.fxhash.xyz/u/greweb**
+**The collection has been released on https://objkt.com/users/greweb**
 
 'Plottable Era: (II) Medieval' is the second generator in the "Era" generators series, highlighting different periods and civilizations. Following "Primitive", this new series shows epic battle in a medieval scenery with mountains, castles, and ships.
 
@@ -24,7 +24,7 @@ CC BY-NC-ND 4.0
 
 ## Technical stack
 
-- [lib.rs](./rust/src/lib.rs) Rust for the generative art logic and SVG generation. Libraries: `serde, serde_json, getrandom, instant, rand, fontdue, noise, image, bs58, base64`.
+- [lib.rs](./src/lib.rs) Rust for the generative art logic and SVG generation. Libraries: `serde, serde_json, getrandom, instant, rand, fontdue, noise, image, bs58, base64`.
 - [index.js](./index.js) WASM + WebGL for the frontend rendering. Libraries: `REGL`.
 
 ## Features

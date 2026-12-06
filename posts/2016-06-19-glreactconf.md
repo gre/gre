@@ -15,7 +15,7 @@ tags:
 [glsl-spec]: https://www.khronos.org/registry/gles/specs/2.0/GLSL_ES_Specification_1.0.17.pdf
 [gl-react-blur]: https://github.com/gre/gl-react-blur
 [gl-react-negative]: https://github.com/gre/gl-react-negative
-[gl-react-constrast-saturation-brightness]: https://github.com/gre/gl-react-constrast-saturation-brightness
+[gl-react-contrast-saturation-brightness]: https://github.com/gre/gl-react-contrast-saturation-brightness
 [gl-react-hue-rotate]: https://github.com/gre/gl-react-hue-rotate
 [gl-react-color-matrix]: https://github.com/gre/gl-react-color-matrix
 
@@ -469,7 +469,7 @@ If we inspect with React Dev Tools what our `<Surface/>` actually gets render in
 
 ![](/images/2016/03/resolved_rendering.png)
 
-Actually, the `Surface` get rendered into a... `<div/>` **(1)**. We need to do this because we need to not only render the Canvas **(3)** but we also need to render any possible content that was passed-in the stack that would need to get rasterized (in web context, it can be a **video** or another **canvas**). In our case, it's the `<Title/>` component, that is backed with **react-canvas** to draw Text using a Canvas (the only simple way to get texts in WebGL). So this is why we need **(2)**, that is a container for the content, that container is moved behind the canvas and is made invisible (unless you enable some hidden secret props! [read more about advanced props of Surface in the documentation](https://projectseptemberinc.gitbooks.io/gl-react/content/docs/api/Surface.html)).
+Actually, the `Surface` get rendered into a... `<div/>` **(1)**. We need to do this because we need to not only render the Canvas **(3)** but we also need to render any possible content that was passed-in the stack that would need to get rasterized (in web context, it can be a **video** or another **canvas**). In our case, it's the `<Title/>` component, that is backed with **react-canvas** to draw Text using a Canvas (the only simple way to get texts in WebGL). So this is why we need **(2)**, that is a container for the content, that container is moved behind the canvas and is made invisible (unless you enable some hidden secret props! [read more about advanced props of Surface in the documentation](https://github.com/gre/gl-react)).
 
 ### How gl-react optimizes the effects stack & factorize computation
 
@@ -520,7 +520,7 @@ and to make it work with React Native too.
 
 - [gl-react-blur][gl-react-blur]
 - [gl-react-negative][gl-react-negative]
-- [gl-react-constrast-saturation-brightness][gl-react-constrast-saturation-brightness]
+- [gl-react-contrast-saturation-brightness][gl-react-contrast-saturation-brightness]
 - [gl-react-hue-rotate][gl-react-hue-rotate]
 - [gl-react-color-matrix][gl-react-color-matrix]
 
@@ -543,4 +543,4 @@ and to make it work with React Native too.
 
 This library begin the journey of bringing OpenGL to most people using the React simplicity, hiding some complex parts of OpenGL but allowing to implement the fundamental functional bricks of it.
 
-There are a bunch of other features that would take me weeks to explain, but feel free to [read the documentation to learn more about the other props and features](https://projectseptemberinc.gitbooks.io/gl-react/content/).
+There are a bunch of other features that would take me weeks to explain, but feel free to [read the documentation to learn more about the other props and features](https://github.com/gre/gl-react).

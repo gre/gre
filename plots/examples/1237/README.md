@@ -11,4 +11,3 @@ tags:
 premium plot made from the Plottable Spirals generator, specifically curated and co-signed by Arthur Simony and @greweb for this collaboration.
 
 - Link to the shop: https://achetezdelart.shop/collections/arthur-simony-greweb
-- Link to an extended article: https://www.fxhash.xyz/article/the-fascination-of-pen-plotting-handwriting-and-spirals
