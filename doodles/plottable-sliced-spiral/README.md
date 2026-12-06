@@ -1,6 +1,6 @@
 ## Plottable Sliced Spiral
 
-**=> https://www.fxhash.xyz/generative/24533 <=**
+**=> https://objkt.com/collections/fxhash/projects/24533 <=**
 
 Celebrating Genuary 2023 with this collection of only 32 items. As part of Genuary #31, I revisited spiral strokes exploration (https://greweb.me/plots/636) and mixed it with another slicing study (https://greweb.me/plots/823). Can't wait to see what unique pieces will emerge among the 32. From minimalistic to destructed spiral, various spins and rare color cases.
 

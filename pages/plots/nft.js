@@ -195,11 +195,11 @@ const choices = [
     addressReal: "tz1cgQAQfECg5bPASYTMyJ9QJQjSUi8rfL67",
     amount: "80 tz",
     tokenNftURL:
-      "https://objkt.com/asset/KT1EhesmoVKQ3qTjG9V2MmYxQn7HVtozk3RP/0",
+      "https://objkt.com/tokens/KT1EhesmoVKQ3qTjG9V2MmYxQn7HVtozk3RP/0",
     collections: [
       {
-        url: "https://www.fxhash.xyz/u/greweb",
-        description: "IF NOT REDEEMABLE, any Plottable work from fxhash.xyz/u/greweb",
+        url: "https://objkt.com/users/greweb",
+        description: "IF NOT REDEEMABLE, any Plottable work from objkt.com/users/greweb",
       },
     ],
   },
@@ -420,14 +420,6 @@ export default function Home({ tag }) {
                 </div>
               </Row>
 
-              {choice.allEditions ? (
-                <Row>
-                  <Circle n={2} />
-                  <CTA href="https://alleditions.art/artist/greweb">
-                    🛒 Order it on alleditions.art
-                  </CTA>
-                </Row>
-              ) : (
                 <>
                   <Row>
                     <Circle n={2} />
@@ -521,7 +513,6 @@ export default function Home({ tag }) {
                     </div>
                   </Row>
                 </>
-              )}
             </div>
 
             <h3

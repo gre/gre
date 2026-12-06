@@ -2,7 +2,7 @@
 
 <img src="../../public/images/plots/544.gif" width="360" />
 
-**A collection on [fx(hash)](https://www.fxhash.xyz/generative/14692)**
+**A collection on [fx(hash)](https://objkt.com/collections/fxhash/projects/14692)**
 
 'Circleception' explores fractal-like zoom loops (the art infinitely reproduces inside itself), packing circles, filled with various techniques.
 

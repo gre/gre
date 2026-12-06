@@ -18,7 +18,7 @@ tags:
 [8]: http://caniuse.com/#search=webgl
 [12]: http://www.egonelbre.com/js/jsfx/
 [16]: http://www.opengl.org/documentation/glsl/
-[17]: http://glsl.heroku.com/
+[17]: https://glslsandbox.com/
 [19]: https://github.com/gre/dta/blob/master/app/models/models.scala
 [20]: http://playframework.org/
 

@@ -5,13 +5,13 @@ image: /images/plots/509.gif
 video: /images/plots/509.mp4
 description: "This plot is the first of a series of 7 plots that reveal 'Plottable Wireframe (8 frames)' – my next plottable generative art on fxhash"
 sourceFolderURL: https://github.com/gre/gre/tree/master/doodles/plottable-wireframe-loop
-nftGenerator: https://www.fxhash.xyz/generative/13157
+nftGenerator: https://objkt.com/collections/fxhash/projects/13157
 tags:
   - plotloop
   - wireframe
 ---
 
-_As always, it's by making a lot of prototypes that we can verify plotting constraints. I take this opportunity to share a series of 7 "reveals" that will show main features of "Plottable Wireframe (8 frames)" – my next plottable generative art on [fx(hash) platform](https://fxhash.xyz/u/greweb)._
+_As always, it's by making a lot of prototypes that we can verify plotting constraints. I take this opportunity to share a series of 7 "reveals" that will show main features of "Plottable Wireframe (8 frames)" – my next plottable generative art on [fx(hash) platform](https://objkt.com/users/greweb)._
 
 > This will be the first generative plot loop on a generative art marketplace! The concept is that a physical plot of 8 frames on a A4 paper can be animated back into an animation. The digital preview will be nice as well.
 

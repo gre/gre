@@ -7,9 +7,9 @@ tags:
   - plot
 ---
 [plotnft]: https://greweb.me/plots/nft
-[fxhash]: https://www.fxhash.xyz/u/greweb
+[fxhash]: https://objkt.com/users/greweb
 
-**=> https://www.fxhash.xyz/u/greweb <= is where you can find my plottable generators.**
+**=> https://objkt.com/users/greweb <= is where you can find my plottable generators.**
 
 I plan to release a plottable generator every Wednesday – this article covers today's release & share some thoughts on how to approach generative art variety.
 
@@ -19,7 +19,7 @@ I plan to release a plottable generator every Wednesday – this article covers 
 <img width="40%" src="/images/2021/11/plottablestorm/digital.jpg" style="float: left">
 
 [See article to explain this concept](/2021/11/plottable-storm) released last week with "Plottable Storm" from which I learned and grew some ideas for the next iterations!
-Plottable Storm may still be available on https://www.fxhash.xyz/generative/1050 – it was released via a mint of 10tez, which was pretty expensive for the platform's current price average – but made sense as the first "plottable NFT" of the platform. Note that, getting a physical plot is only an option, on which I will ask (1) to own the NFT and (2) to pay extra fees for me to plot it on demand.
+Plottable Storm may still be available on https://objkt.com/collections/fxhash/projects/1050 – it was released via a mint of 10tez, which was pretty expensive for the platform's current price average – but made sense as the first "plottable NFT" of the platform. Note that, getting a physical plot is only an option, on which I will ask (1) to own the NFT and (2) to pay extra fees for me to plot it on demand.
 
 <br style="clear:both">
 
@@ -31,7 +31,7 @@ I have also improved the ink simulating shader and added animation to make it vi
 
 <video loop autoPlay muted src="/images/2021/12/plottable-mountain-moons/promo1.mp4"  width="100%"></video>
 
-**Find it on => https://www.fxhash.xyz/u/greweb <=**
+**Find it on => https://objkt.com/users/greweb <=**
 
 ## Tips: Prototype, prototype, prototype
 

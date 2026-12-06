@@ -5,7 +5,7 @@ description: 'This is a continuation of "Storm" series. The idea of "two levels"
 image: /images/plots/416.jpg
 tags:
   - A3
-nft: https://objkt.com/asset/KT1XBzsXAGCAPCp69T2fZmQitpu77iE2D1he/2
+nft: https://objkt.com/tokens/KT1XBzsXAGCAPCp69T2fZmQitpu77iE2D1he/2
 ---
 
 This is a continuation of "Storm" series. The idea of "two levels" packing were introduced to create "group" of storms which make some area using only one color.

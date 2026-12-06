@@ -4,7 +4,7 @@ title: "Mandelglitch #12"
 image: /images/plots/1050.jpg
 sourceFolderURL: https://github.com/gre/gre/tree/master/doodles/plottable-mandelglitch
 sourceFolder: plottable-mandelglitch
-nft: https://www.fxhash.xyz/gentk/FX1-977
+nft: https://objkt.com/tokens/KT1EfsNuqwLAWDd3o4pvfUx1CAh5GMdTrRvr/977
 tags:
   - mandelglitch
   - A4

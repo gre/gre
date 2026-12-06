@@ -3,12 +3,12 @@ date: "2021-12-15"
 title: "Plottable Circles"
 image: /images/plots/349.jpg
 description: "Plottable Circles explores concentric circles – varies in the different number of circles, noise scales, inks, line widths and includes some rare shapes."
-nftGenerator: https://www.fxhash.xyz/u/greweb
+nftGenerator: https://objkt.com/users/greweb
 tags:
   - plottable-circles
 ---
 
-> This plottable NFT generator is available on https://www.fxhash.xyz/u/greweb
+> This plottable NFT generator is available on https://objkt.com/users/greweb
 
 Plottable Circles explores concentric circles – varies in the different number of circles, noise scales, inks, line widths and includes some rare shapes.
 

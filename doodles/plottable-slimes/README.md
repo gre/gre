@@ -1,6 +1,6 @@
 # Plottable Slimes
 
-**Collection on https://www.fxhash.xyz/generative/18109**
+**Collection on https://objkt.com/collections/fxhash/projects/18109**
 
 This work explore very slimy objects, packed on a A4 canvas. The generator suggests different kind of paper and ink for the plotter artist to use: white, black, blue, red,... This is designed to be used with Fountain Pen (for white paper) and gel pens (for colored paper).
 

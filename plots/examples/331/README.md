@@ -5,7 +5,7 @@ image: /images/plots/331.jpg
 description: "This plot represents the 'Plottable Mountain Moons' generator."
 sourceFolderURL: https://github.com/gre/gre/tree/master/doodles/plottable-mountain-moons
 sourceFolder: plottable-mountain-moons
-nftGenerator: https://www.fxhash.xyz/generative/1806
+nftGenerator: https://objkt.com/collections/fxhash/projects/1806
 tags:
   - plottable-mountain-moons
 ---

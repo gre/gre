@@ -2,7 +2,7 @@
 date: "2023-04-23"
 title: "Soul Vortex #15"
 image: /images/plots/1078.jpg
-nft: https://www.fxhash.xyz/gentk/FX1-23066
+nft: https://objkt.com/tokens/KT1EfsNuqwLAWDd3o4pvfUx1CAh5GMdTrRvr/23066
 ---
 
 This is a pen plotted interpretation of this shader work by 

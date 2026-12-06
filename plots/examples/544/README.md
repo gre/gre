@@ -5,7 +5,7 @@ image: /images/plots/544.gif
 video: /images/plots/544.mp4
 description: "Plot cover for 'Circleception' plot loop"
 sourceFolderURL: https://github.com/gre/gre/tree/master/doodles/plottable-loop-circleception
-nftGenerator: https://www.fxhash.xyz/generative/14692
+nftGenerator: https://objkt.com/collections/fxhash/projects/14692
 tags:
   - plotloop
   - circleception

@@ -7,7 +7,7 @@ tags:
   - genuary
 ---
 
-**Tribute to [@maxwellinked's work](https://objkt.com/profile/maxwellinked)** and notably the "Waiting Room": https://objkt.com/asset/hicetnunc/606990.
+**Tribute to [@maxwellinked's work](https://objkt.com/profile/maxwellinked)** and notably the "Waiting Room": https://objkt.com/tokens/hicetnunc/606990.
 
 Please check @maxwellinked's work, Tim Maxwell is an awesome artist that is drawing by hand with a pen a lot of consecutive lines. I have tried to reproduce some of his style with automation and with a plotting machine for the [Genuary](https://genuary.art/) entry **_"Trade styles with a friend."_** (JAN.6)
 

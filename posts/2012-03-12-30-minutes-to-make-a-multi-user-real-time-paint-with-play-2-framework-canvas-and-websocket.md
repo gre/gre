@@ -12,7 +12,7 @@ tags:
   - websocket
 ---
 
-[1]: http://playpainter.greweb.fr/
+[1]: https://github.com/gre/playpainter
 [2]: http://playframework.com
 [3]: http://www.whatwg.org/specs/web-apps/current-work/multipage/the-canvas-element.html
 [4]: http://dev.w3.org/html5/websockets/

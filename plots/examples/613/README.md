@@ -2,7 +2,7 @@
 date: "2022-08-13"
 title: "Draad #162 by monokai"
 image: /images/plots/613.jpg
-nft: https://www.fxhash.xyz/gentk/917023
+nft: https://objkt.com/tokens/KT1U6EHmNxJTkvaWJ4ThczG4FSDaHC21ssvi/917023
 ---
 
 Plot made with gel pens on black paper.

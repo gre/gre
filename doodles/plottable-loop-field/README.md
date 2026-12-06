@@ -1,6 +1,6 @@
 # Plottable Field (8 frames)
 
-**Collection on https://www.fxhash.xyz/generative/13643**
+**Collection on https://objkt.com/collections/fxhash/projects/13643**
 
 <img src="../../public/images/plots/537.gif" width="320" />
 

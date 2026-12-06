@@ -3,7 +3,7 @@ date: "2022-11-30"
 title: "Era (1) Primitive #107"
 image: /images/plots/840.jpg
 description: "Plot done with Plottable Era (1) Primitive generator"
-nft: https://www.fxhash.xyz/gentk/996018
+nft: https://objkt.com/tokens/KT1U6EHmNxJTkvaWJ4ThczG4FSDaHC21ssvi/996018
 sourceFolderURL: https://github.com/gre/gre/tree/master/doodles/plottable-era-primitive
 tags:
   - era

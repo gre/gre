@@ -4,7 +4,7 @@ title: "Mountain Moons #254"
 image: /images/plots/556.jpg
 tweet: https://twitter.com/tijeduppen/status/1540415377431302145
 sourceFolderURL: https://github.com/gre/gre/tree/master/doodles/plottable-mountain-moons
-nft: https://www.fxhash.xyz/gentk/157110
+nft: https://objkt.com/tokens/KT1KEa8z6vWXDJrVqtMrAeDVzsvxat3kHaCE/157110
 tags:
   - mountain-moons
 ---

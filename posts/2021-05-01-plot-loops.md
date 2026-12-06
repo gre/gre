@@ -62,7 +62,7 @@ I believe a lot of this hybrid idea of mixing plot, animation, and NFTs. It was 
 
 who recently released a very similar idea! <del>She has 2 more frames yet to be taken!</del> Not anymore!
 
-<a href="https://teia.art/objkt/42546"><img src="https://ipfs.io/ipfs/QmXcAWQTaGHQp4BGy1krER284PoaPCNhKYzDrxp86MaM7b" style="max-width: 300px"></a>
+<a href="https://teia.art/objkt/42546"><img src="https://cache.teia.rocks/ipfs/QmXcAWQTaGHQp4BGy1krER284PoaPCNhKYzDrxp86MaM7b" style="max-width: 300px"></a>
 
 She is also creating impressive drawing work as seen on her website: https://www.marionguy.com/shop
 
@@ -76,7 +76,7 @@ who is doing a [stuning work](https://teia.art/tz/tz2Pkj2xWJovKKCsABjnr3NbyMVJTM
 
 He recently did a very cool NFT in collaboration with **Lionel Radisson** [@MAKIO135](https://twitter.com/MAKIO135):
 
-<a href="https://teia.art/objkt/53662"><video style="max-width: 300px" controls autoplay loop src="https://ipfs.io/ipfs/QmaGfhSgWX1UTq6jPX11mfHDxccK5eXGYqi6u71zNLaBhY"/></a>
+<a href="https://teia.art/objkt/53662"><video style="max-width: 300px" controls autoplay loop src="https://cache.teia.rocks/ipfs/QmaGfhSgWX1UTq6jPX11mfHDxccK5eXGYqi6u71zNLaBhY"/></a>
 
 ### ...so many other artists!
 

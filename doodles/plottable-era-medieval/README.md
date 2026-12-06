@@ -1,6 +1,6 @@
 # Plottable Era: (II) Medieval
 
-**The collection has been released on https://www.fxhash.xyz/u/greweb**
+**The collection has been released on https://objkt.com/users/greweb**
 
 'Plottable Era: (II) Medieval' is the second generator in the "Era" generators series, highlighting different periods and civilizations. Following "Primitive", this new series shows epic battle in a medieval scenery with mountains, castles, and ships.
 

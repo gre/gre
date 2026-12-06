@@ -9,6 +9,6 @@ tags:
   - train-station
 ---
 
-_This plot is a prototype out of the generator 'Plottable Memories: Train Station' – generative art on [fxhash](https://www.fxhash.xyz/generative/17373)._
+_This plot is a prototype out of the generator 'Plottable Memories: Train Station' – generative art on [fxhash](https://objkt.com/collections/fxhash/projects/17373)._
 
 <img src="/images/plots/609z.jpg" width="100%">

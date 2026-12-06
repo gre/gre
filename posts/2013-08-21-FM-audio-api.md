@@ -62,7 +62,7 @@ Now, as a first demo,
 let's see what happens if our **FM Modulator is an LFO**,
 _(i.e. if that Modulator is in low frequency range)_.
 
-<iframe width="100%" height="310" src="http://fiddle.jshell.net/FvnJx/58/show/light/" allowfullscreen="allowfullscreen" frameborder="0"></iframe>
+<iframe width="100%" height="310" src="https://jsfiddle.net/FvnJx/58/embedded/result/" allowfullscreen="allowfullscreen" frameborder="0"></iframe>
 <a href="http://jsfiddle.net/FvnJx/58/" target="_blank" style="display: block; text-align: right">Open on jsfiddle</a>
 
 Observe in the Carrier graphs how **the waveform is regulary compressed and decompressed**. If you increase the Modulator frequency, it will speed up this effect. A real FM is about speeding up that effect up to the audible range...
@@ -78,7 +78,7 @@ lfo.connect(carrier.frequency);
 Now, if we increase the frequency to the hearing range, here is what happens:
 _(in that example you can also change the Carrier frequency)_
 
-<iframe width="100%" height="310" src="http://fiddle.jshell.net/x4CWR/36/show/light/" allowfullscreen="allowfullscreen" frameborder="0"></iframe>
+<iframe width="100%" height="310" src="https://jsfiddle.net/x4CWR/36/embedded/result/" allowfullscreen="allowfullscreen" frameborder="0"></iframe>
 <a href="http://jsfiddle.net/x4CWR/36/" target="_blank" style="display: block; text-align: right">Open on jsfiddle</a>
 
 It's as if that **once the Modulator reaches that audible barrier, it kind of becomes a second audible synthesizer**,
@@ -95,14 +95,14 @@ One thing you may also have notice in the previous example is that most of the g
 Now, if we add more restrictions and only **snap the possible modulator frequencies**
 to a **multiple of the carrier frequency**, here is what happens:
 
-<iframe width="100%" height="310" src="http://fiddle.jshell.net/Euezv/17/show/light/" allowfullscreen="allowfullscreen" frameborder="0"></iframe>
+<iframe width="100%" height="310" src="https://jsfiddle.net/Euezv/17/embedded/result/" allowfullscreen="allowfullscreen" frameborder="0"></iframe>
 <a href="http://jsfiddle.net/Euezv/17/" target="_blank" style="display: block; text-align: right">Open on jsfiddle</a>
 
 This harmonic result is due a simple fact in music: **Mutiplying a note frequency by 2 is equivalent to Increasing that note by one octave,** meaning the note has the same tone but is one-octave higher. (and vice versa for the division). _BTW, you may have noticed that fact by repetition of peaks in the previous example Spectrum Visualization._
 
 Now we can release some restrictions by also allowing frequencies multiple of `carrier frequency / 4`, which means allowing to increase/decrease by an **octave**, a **semi-octave** or a **quarter-of-octave**.
 
-<iframe width="100%" height="310" src="http://fiddle.jshell.net/DFSwN/13/show/light/" allowfullscreen="allowfullscreen" frameborder="0"></iframe>
+<iframe width="100%" height="310" src="https://jsfiddle.net/DFSwN/13/embedded/result/" allowfullscreen="allowfullscreen" frameborder="0"></iframe>
 <a href="http://jsfiddle.net/DFSwN/13/" target="_blank" style="display: block; text-align: right">Open on jsfiddle</a>
 
 _Eventually you could even allow more freedom using multiple of `carrier freq / 12`, because an octave is equally divided by 12 in the [Chromatic scale](http://en.wikipedia.org/wiki/Chromatic_scale)._
@@ -113,7 +113,7 @@ A very interesting part of the job is also to change the **amplitude of the modu
 
 Try to change the modulator amplitude on the following demo:
 
-<iframe width="100%" height="310" src="http://fiddle.jshell.net/DAT5S/12/show/light/" allowfullscreen="allowfullscreen" frameborder="0"></iframe>
+<iframe width="100%" height="310" src="https://jsfiddle.net/DAT5S/12/embedded/result/" allowfullscreen="allowfullscreen" frameborder="0"></iframe>
 <a href="http://jsfiddle.net/DAT5S/12/" target="_blank" style="display: block; text-align: right">Open on jsfiddle</a>
 
 Technically, we can easily control that range to any by changing the gain of the Modulator with a `GainNode` which is just a tool to scale the amplitude of a signal.
@@ -134,7 +134,7 @@ We will generally **automate that amplitude through time for each note triggered
 Here is a demo.
 Play, try to hold and release a note (using the Play button or SPACE), and observe how the Spectrum Analyzer is moving:
 
-<iframe width="100%" height="400" src="http://fiddle.jshell.net/tyEKr/32/show/light/" allowfullscreen="allowfullscreen" frameborder="0"></iframe>
+<iframe width="100%" height="400" src="https://jsfiddle.net/tyEKr/32/embedded/result/" allowfullscreen="allowfullscreen" frameborder="0"></iframe>
 <a href="http://jsfiddle.net/tyEKr/32/" target="_blank" style="display: block; text-align: right">Open on jsfiddle</a>
 
 **Two different envelopes** has been used: one for the **Modulator** and one for the **Carrier** which produce **different sound effects in a note lifespan**.
@@ -147,7 +147,7 @@ but you can try them in the ZOUND project (or see again the video)._
 Another interesting effect occurs **when the frequency of the Modulator is very close to the frequency of the Carrier**.
 In the following example, we have set both oscillators to the same frequency but we expose a "detune" parameter which allows to change a bit the frequency of the Modulator.
 
-<iframe width="100%" height="400" src="http://fiddle.jshell.net/X95S6/10/show/light/" allowfullscreen="allowfullscreen" frameborder="0"></iframe>
+<iframe width="100%" height="400" src="https://jsfiddle.net/X95S6/10/embedded/result/" allowfullscreen="allowfullscreen" frameborder="0"></iframe>
 <a href="http://jsfiddle.net/X95S6/10/" target="_blank" style="display: block; text-align: right">Open on jsfiddle</a>
 
 You can slightly notice that a sound is regulary looping like if it was an LFO effect. You can also visualize it on the graph.

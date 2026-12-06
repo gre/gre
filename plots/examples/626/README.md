@@ -8,7 +8,7 @@ tags:
   - slimes
 ---
 
-_This plot is a prototype out of the generator 'Plottable Slimes' – generative art on [fxhash](https://www.fxhash.xyz/generative/18109)._
+_This plot is a prototype out of the generator 'Plottable Slimes' – generative art on [fxhash](https://objkt.com/collections/fxhash/projects/18109)._
 
 <img src="/images/plots/626photo.jpg" width="100%">
 

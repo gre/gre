@@ -161,7 +161,7 @@ export default function Home({ plot, prev, next }) {
                   <dd key={objkt}>
                     <a
                       target="_blank"
-                      href={`https://www.objkt.com/objkt/${objkt}`}
+                      href={`https://objkt.com/tokens/hicetnunc/${objkt}`}
                       rel="noreferrer"
                     >
                       OBJKT#{objkt}

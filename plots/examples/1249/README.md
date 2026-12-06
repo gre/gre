@@ -4,7 +4,7 @@ title: "Plottable Spirals #2"
 image: /images/plots/1249.jpg
 sourceFolderURL: https://github.com/gre/gre/tree/master/doodles/plottable-spirals
 sourceFolder: plottable-spirals
-nft: https://www.fxhash.xyz/gentk/FX1-116024
+nft: https://objkt.com/tokens/KT1EfsNuqwLAWDd3o4pvfUx1CAh5GMdTrRvr/116024
 tags:
   - plottable-spirals
 ---

@@ -2,7 +2,7 @@
 date: "2023-01-29"
 title: "Organic Crystal"
 image: /images/plots/903.jpg
-nftGenerator: https://www.fxhash.xyz/generative/24216
+nftGenerator: https://objkt.com/collections/fxhash/projects/24216
 tags:
 - genuary
 - 3dprint

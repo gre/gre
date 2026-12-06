@@ -7,4 +7,3 @@ tags:
 ---
 
 One of my first exploration of this technique using different lines that diverges when there are more color to print.
-Plot tribute to https://ethblock.art/create/19 which completed.

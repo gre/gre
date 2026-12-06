@@ -19,10 +19,10 @@ tags:
 [5]: http://github.com/gre/glsl.js
 [6]: http://gre.github.io/glsl.js/test
 [7]: http://gre.github.io/glsl.js/examples/pong/
-[8]: http://glsl.heroku.com
+[8]: https://glslsandbox.com/
 [13]: http://gre.github.io/glsl.js/examples/helloworld
 [15]: http://www.khronos.org/registry/gles/specs/2.0/GLSL_ES_Specification_1.0.17.pdf
-[16]: http://glsl.heroku.com/
+[16]: https://glslsandbox.com/
 [24]: http://gre.github.io/glsl.js/examples/canvas-text/
 [25]: http://gre.github.io/glsl.js/examples/video/
 [26]: http://gre.github.io/glsl.js/examples/mario_sprites/

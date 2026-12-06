@@ -2,7 +2,7 @@
 date: "2023-02-12"
 title: "Gold & Silver squares"
 image: /images/plots/906.jpg
-nft: https://objkt.com/asset/KT1FxuHijMyjUiHbAd9b3faaRUvo95oDnjM5/1
+nft: https://objkt.com/tokens/KT1FxuHijMyjUiHbAd9b3faaRUvo95oDnjM5/1
 tweet: https://twitter.com/greweb/status/1624738454717321217
 tags:
 - A4
