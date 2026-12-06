@@ -38,7 +38,7 @@ CC BY-NC-ND 4.0
 
 ## Technical stack
 
-- [lib.rs](./rust/src/lib.rs) Rust for the generative art logic and SVG generation. Libraries: `serde, serde_json, rand, noise, image, hex, svg`.
+- [lib.rs](./src/lib.rs) Rust for the generative art logic and SVG generation. Libraries: `serde, serde_json, rand, noise, image, hex, svg`.
 - [index.js](./index.js) WASM + WebGL for the frontend rendering. Libraries: `React, gl-react`.
 
 ## Other notes from @greweb

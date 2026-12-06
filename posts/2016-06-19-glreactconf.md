@@ -15,7 +15,7 @@ tags:
 [glsl-spec]: https://www.khronos.org/registry/gles/specs/2.0/GLSL_ES_Specification_1.0.17.pdf
 [gl-react-blur]: https://github.com/gre/gl-react-blur
 [gl-react-negative]: https://github.com/gre/gl-react-negative
-[gl-react-constrast-saturation-brightness]: https://github.com/gre/gl-react-constrast-saturation-brightness
+[gl-react-contrast-saturation-brightness]: https://github.com/gre/gl-react-contrast-saturation-brightness
 [gl-react-hue-rotate]: https://github.com/gre/gl-react-hue-rotate
 [gl-react-color-matrix]: https://github.com/gre/gl-react-color-matrix
 
@@ -520,7 +520,7 @@ and to make it work with React Native too.
 
 - [gl-react-blur][gl-react-blur]
 - [gl-react-negative][gl-react-negative]
-- [gl-react-constrast-saturation-brightness][gl-react-constrast-saturation-brightness]
+- [gl-react-contrast-saturation-brightness][gl-react-contrast-saturation-brightness]
 - [gl-react-hue-rotate][gl-react-hue-rotate]
 - [gl-react-color-matrix][gl-react-color-matrix]
 

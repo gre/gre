@@ -11,7 +11,7 @@ objkts:
   - 98062
 ---
 
-Here is "Rainbow Roots", my 4th [**plot loop** (see article)](https://greweb.me/2021/05/plot-loops). **The main digital art is a 1920p video loop of 8 frames available as a [Tezos hicetnunc NFT](https://www.hicetnunc.xyz/objkt/98062)**. The physical art are the 8 frames, plotted with 2 fountain pens on Bristol A4 paper (250g), and offered when [buying the NFT](https://www.hicetnunc.xyz/objkt/98062).
+Here is "Rainbow Roots", my 4th [**plot loop** (see article)](https://greweb.me/2021/05/plot-loops). **The main digital art is a 1920p video loop of 8 frames available as a [Tezos hicetnunc NFT](https://teia.art/objkt/98062)**. The physical art are the 8 frames, plotted with 2 fountain pens on Bristol A4 paper (250g), and offered when [buying the NFT](https://teia.art/objkt/98062).
 
 There are 8 plots available for sale and there will be no other editions of these plot loop frames. You can chose which frame you buy as the NFT editions are segmented into different prices. 20.1 tez for the first frame, 20.2 for the second and so on up to 20.8.
 

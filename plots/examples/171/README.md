@@ -10,7 +10,7 @@ objkts:
   - 144002
 ---
 
-Here is "Ring of faces" my 8th ["plot loop" (see article)](https://greweb.me/2021/05/plot-loops). The main digital art is a 1920p video loop of 8 frames available as a [Tezos hicetnunc NFT](https://www.hicetnunc.xyz/objkt/144002). The physical art is 8 frames of A4 size, plotted with a black fountain pen on 300 g/m2 grain paper, and offered when [buying the NFT](https://www.hicetnunc.xyz/objkt/144002) (8 editions, assigned in buy order).
+Here is "Ring of faces" my 8th ["plot loop" (see article)](https://greweb.me/2021/05/plot-loops). The main digital art is a 1920p video loop of 8 frames available as a [Tezos hicetnunc NFT](https://teia.art/objkt/144002). The physical art is 8 frames of A4 size, plotted with a black fountain pen on 300 g/m2 grain paper, and offered when [buying the NFT](https://teia.art/objkt/144002) (8 editions, assigned in buy order).
 
 <img src="/images/plots/171zoom1.jpg" width="100%">
 

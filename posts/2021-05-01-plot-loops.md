@@ -24,15 +24,15 @@ I am thrilled to release my first **"plot loop"** and plan to release one every 
 
 ### Plots and NFT ?!
 
-**Plot loop animations will be released as [Non Fungible Token (NFT)](https://www.youtube.com/watch?v=Y-i9Jsm95ro)** on [hicetnunc](https://www.hicetnunc.xyz/). It allows anyone with Tezos crypto currency to acquire this video on Tezos blockchain. Digital collectors are collecting one edition of this NFT which adds to their collection: **The NFT video is an art in itself**. On top of this, physical collectors can also claim the shipping of the physical art of the frame corresponding to the collected NFT edition (there is as many editions as there are frames plotted).
+**Plot loop animations will be released as [Non Fungible Token (NFT)](https://www.youtube.com/watch?v=Y-i9Jsm95ro)** on [hicetnunc](https://teia.art/). It allows anyone with Tezos crypto currency to acquire this video on Tezos blockchain. Digital collectors are collecting one edition of this NFT which adds to their collection: **The NFT video is an art in itself**. On top of this, physical collectors can also claim the shipping of the physical art of the frame corresponding to the collected NFT edition (there is as many editions as there are frames plotted).
 
 **This is a hybrid concept between physical and digital art.** By buying a frame (by order of buy), the first buyer has the possibility to chose what happens to the physical art: either you allow me to keep it OR you can claim it (contact me on Twitter) and have me sending it anywhere in the world!
 
-> I'm writing a bigger article about my recent NFT exploration and my art in general. I've been exploring so many ideas recently. I already sold some plots via NFTs, I am very honored to have found some buyers 😍. They can still be found at [hic.link/greweb](https://hic.link/greweb). I'm currently burning them one after the other to expire the possibility to buy them as I will focus on these new projects.
+> I'm writing a bigger article about my recent NFT exploration and my art in general. I've been exploring so many ideas recently. I already sold some plots via NFTs, I am very honored to have found some buyers 😍. They can still be found at [teia.art/greweb](https://teia.art/greweb). I'm currently burning them one after the other to expire the possibility to buy them as I will focus on these new projects.
 
 ## First release, the triplanet loop
 
-**hicetnunc NFT: [OBJKT#57902](https://www.hicetnunc.xyz/objkt/57902)**
+**hicetnunc NFT: [OBJKT#57902](https://teia.art/objkt/57902)**
 
 <a href="/plots/121"><img width="50% " src="/images/plots/121.gif"/></a>
 
@@ -62,7 +62,7 @@ I believe a lot of this hybrid idea of mixing plot, animation, and NFTs. It was 
 
 who recently released a very similar idea! <del>She has 2 more frames yet to be taken!</del> Not anymore!
 
-<a href="https://www.hicetnunc.xyz/objkt/42546"><img src="https://cloudflare-ipfs.com/ipfs/QmXcAWQTaGHQp4BGy1krER284PoaPCNhKYzDrxp86MaM7b" style="max-width: 300px"></a>
+<a href="https://teia.art/objkt/42546"><img src="https://ipfs.io/ipfs/QmXcAWQTaGHQp4BGy1krER284PoaPCNhKYzDrxp86MaM7b" style="max-width: 300px"></a>
 
 She is also creating impressive drawing work as seen on her website: https://www.marionguy.com/shop
 
@@ -72,11 +72,11 @@ who is behind [plotterfiles.com](https://plotterfiles.com/) platform. He also do
 
 ### Thomas Lin Pedersen [@thomasp85](https://twitter.com/thomasp85)
 
-who is doing a [stuning work](https://www.hicetnunc.xyz/tz/tz2Pkj2xWJovKKCsABjnr3NbyMVJTMBkpTvb) and very impressive landscapes. Also selling NFT for shipping physical print.
+who is doing a [stuning work](https://teia.art/tz/tz2Pkj2xWJovKKCsABjnr3NbyMVJTMBkpTvb) and very impressive landscapes. Also selling NFT for shipping physical print.
 
 He recently did a very cool NFT in collaboration with **Lionel Radisson** [@MAKIO135](https://twitter.com/MAKIO135):
 
-<a href="https://www.hicetnunc.xyz/objkt/53662"><video style="max-width: 300px" controls autoplay loop src="https://ipfs.io/ipfs/QmaGfhSgWX1UTq6jPX11mfHDxccK5eXGYqi6u71zNLaBhY"/></a>
+<a href="https://teia.art/objkt/53662"><video style="max-width: 300px" controls autoplay loop src="https://ipfs.io/ipfs/QmaGfhSgWX1UTq6jPX11mfHDxccK5eXGYqi6u71zNLaBhY"/></a>
 
 ### ...so many other artists!
 
