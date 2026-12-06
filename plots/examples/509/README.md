@@ -11,7 +11,7 @@ tags:
   - wireframe
 ---
 
-_As always, it's by making a lot of prototypes that we can verify plotting constraints. I take this opportunity to share a series of 7 "reveals" that will show main features of "Plottable Wireframe (8 frames)" – my next plottable generative art on [fx(hash) platform](https://objkt.com/users/greweb)._
+_As always, it's by making a lot of prototypes that we can verify plotting constraints. I take this opportunity to share a series of 7 "reveals" that will show main features of "Plottable Wireframe (8 frames)" – my next plottable generative art on [fx(hash) platform](https://objkt.com/users/tz1cgQAQfECg5bPASYTMyJ9QJQjSUi8rfL67)._
 
 > This will be the first generative plot loop on a generative art marketplace! The concept is that a physical plot of 8 frames on a A4 paper can be animated back into an animation. The digital preview will be nice as well.
 

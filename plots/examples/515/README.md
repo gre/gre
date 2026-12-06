@@ -16,6 +16,6 @@ tags:
 
 <img src="/images/plots/515z.jpg" width="100%"/>
 
-_As always, it's by making a lot of prototypes that we can verify plotting constraints. I take this opportunity to share a series of 7 "reveals" that will show main features of "Plottable Wireframe (8 frames)" – my next plottable generative art on [fx(hash) platform](https://objkt.com/users/greweb)._
+_As always, it's by making a lot of prototypes that we can verify plotting constraints. I take this opportunity to share a series of 7 "reveals" that will show main features of "Plottable Wireframe (8 frames)" – my next plottable generative art on [fx(hash) platform](https://objkt.com/users/tz1cgQAQfECg5bPASYTMyJ9QJQjSUi8rfL67)._
 
 <img src="/images/plots/515prototypes.jpg" width="100%"/>
